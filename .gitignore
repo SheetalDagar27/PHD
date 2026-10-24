@@ -1,0 +1,7 @@
+01_filtered_fasta/
+02_aligned_fasta/
+03_snp_results/
+05_mcan_networks/
+09_annot/genbank/
+*.joblib
+__pycache__/
